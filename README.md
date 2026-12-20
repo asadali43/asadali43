@@ -30,6 +30,6 @@ BS Information Technology, Bahauddin Zakariya University, 2021–2025
 
 ## Connect
 
-- Portfolio: https://asad-portfolio-asad-tech1.vercel.app/
+- Portfolio: https://asadaliiidevv.vercel.app/
 - LinkedIn: https://www.linkedin.com/in/asadali43/
 - Email: i.asadali.dev@gmail.com
