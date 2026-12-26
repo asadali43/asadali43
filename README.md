@@ -27,10 +27,10 @@
 ## TECH STACK
 
 <p align="left">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nodejs,express,mysql,mongodb,py,fastapi,selenium,playwright,qt" alt="Tech stack"></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nodejs,express,mysql,mongodb,py,fastapi,selenium,qt" alt="Tech stack"></a>
 </p>
 
-React · Node.js · Express · MySQL · MongoDB · Python · PySide6 · FastAPI · Playwright · Selenium
+React · Node.js · Express · MySQL · MongoDB · Python · FastAPI · Selenium · Playwright · PySide6
 
 ---
 
